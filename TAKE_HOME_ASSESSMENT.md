@@ -40,7 +40,9 @@ I created a proxy via src/setupProxy.js to route api requests to the Node.js bac
 I found a Service Worker that aggressively intercepted and cached network traffic, which converted POST/PUT/DELETE requests to GET requests.
 So, I removed all service worker related code to make our CRUD notes app work.
 
-The goldencity project does not seem to have unit tests, 
+The goldencity project does not seem to have unit tests, I tested the functionalities myself and also didn't add unit tests for notes to be
+consistent with the provided project. However, in real production project, I would utilize Jest and Supertest to validate the noteController logic, specifically mocking the notesMemoryStore to test edge cases like 404 Not Found and 400 Bad Request.
+
 
 
 ## Deliverables
