@@ -7,6 +7,7 @@ function Navbar() {
 
   const navigation = [
     { name: 'Home', href: '/' },
+    { name: 'Note (Take Home Assessment)', href: '/note' },
     { name: 'Properties', href: '/properties' },
     { name: 'About', href: '/about' },
     { name: 'FAQ', href: '/faq' },

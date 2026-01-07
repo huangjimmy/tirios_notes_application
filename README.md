@@ -25,3 +25,7 @@ The platform is built using:
 
 Special thanks to the Arrived.com team for inspiration and the React/Tailwind CSS communities for their continued support and resources.
 
+## Initial Assignment
+
+See TAKE_HOME_ASSESSMENT.md for details.
+
